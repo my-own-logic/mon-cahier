@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mon cahier</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151716" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="page"></main>
+<input type="file" id="photo" accept="image/*" capture="environment" hidden>
+<input type="file" id="fichier" accept=".txt,.json,.md,text/plain,application/json" hidden>
+<div id="info" role="status"></div>
+<script src="moteur.js"></script>
+<script src="rythme.js"></script>
+<script src="exemple.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

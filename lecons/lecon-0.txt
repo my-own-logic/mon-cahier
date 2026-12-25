@@ -1,0 +1,160 @@
+LEÇON : Leçon 0. Les bases avant de commencer
+MATIÈRE : Maths
+
+FORMULE : L'ordre des opérations
+Parenthèses, puis puissances, puis × et ÷, puis + et −.
+FORMULE : Les signes et le carré
+(−) × (−) = +
+(−3)² = 9 mais −3² = −9
+FORMULE : Les fractions
+Même dénominateur pour additionner.
+Diviser = multiplier par l'inverse.
+FORMULE : Les puissances et la racine
+a^m × a^n = a^(m+n)
+a^0 = 1
+a^(−n) = 1/a^n
+√a = a^(1/2)
+FORMULE : Les identités remarquables
+(a + b)² = a² + 2ab + b²
+(a − b)² = a² − 2ab + b²
+(a + b)(a − b) = a² − b²
+FORMULE : Factoriser
+Factoriser = sortir le facteur commun.
+
+EXERCICE : L'ordre des opérations
+NIVEAU : 1
+NOMBRES : a = 5 (1..12) ; b = 2 (2..6) ; c = 3 (2..6) ; d = 4 (1..12)
+ÉNONCÉ : Calculer {a} − {b} × {c} + {d}
+DÉPART : {a} − {b} × {c} + {d}
+RÉPONSE : {a-b*c+d}
+CORRIGÉ : {a} − {b*c} + {d} = {a-b*c+d}
+
+EXERCICE : Puissance d'un nombre négatif
+NIVEAU : 1
+NOMBRES : a = 2 (2..5) ; n = 3 (2..4)
+ÉNONCÉ : Calculer (−{a})^{n}
+DÉPART : (−{a})^{n}
+RÉPONSE : {(-a)^n}
+
+EXERCICE : Le signe devant la puissance
+NIVEAU : 1
+NOMBRES : a = 2 (2..9)
+ÉNONCÉ : Calculer −{a}²
+DÉPART : −{a}²
+RÉPONSE : {-a^2}
+
+EXERCICE : Additionner des fractions
+NIVEAU : 1
+NOMBRES : a = 2 (1..5) ; b = 3 (2..8) ; c = 1 (1..5) ; d = 6 (2..8) ; a < b ; c < d ; b ≠ d
+ÉNONCÉ : Calculer {a}/{b} + {c}/{d}
+DÉPART : {a}/{b} + {c}/{d}
+RÉPONSE : {a*d+c*b // b*d}
+CORRIGÉ : Même dénominateur : {a*d}/{b*d} + {c*b}/{b*d} = {a*d+c*b // b*d}
+
+EXERCICE : Diviser des fractions
+NIVEAU : 1
+NOMBRES : a = 3 (1..9) ; b = 4 (2..9) ; c = 9 (1..9) ; d = 8 (2..9)
+ÉNONCÉ : Calculer ({a}/{b}) ÷ ({c}/{d})
+DÉPART : ({a}/{b}) ÷ ({c}/{d})
+RÉPONSE : {a*d // b*c}
+CORRIGÉ : {a}/{b} × {d}/{c} = {a*d // b*c}
+
+EXERCICE : Multiplier des puissances
+NIVEAU : 2
+NOMBRES : m = 3 (2..6) ; n = 5 (2..6)
+ÉNONCÉ : Simplifier x^{m} × x^{n}
+DÉPART : x^{m} × x^{n}
+RÉPONSE : x^{m+n}
+
+EXERCICE : Puissance de puissance
+NIVEAU : 2
+NOMBRES : m = 2 (2..6) ; n = 4 (2..5)
+ÉNONCÉ : Simplifier (x^{m})^{n}
+DÉPART : (x^{m})^{n}
+RÉPONSE : x^{m*n}
+
+EXERCICE : Diviser des puissances
+NIVEAU : 2
+NOMBRES : m = 7 (4..9) ; n = 3 (2..7) ; m > n
+ÉNONCÉ : Simplifier x^{m} / x^{n}
+DÉPART : x^{m} / x^{n}
+RÉPONSE : x^{m-n}
+
+EXERCICE : Exposant négatif
+NIVEAU : 2
+NOMBRES : a = 2 (2..6) ; n = 3 (1..3)
+ÉNONCÉ : Calculer {a}^(−{n})
+DÉPART : {a}^(−{n})
+RÉPONSE : 1/{a^n}
+
+EXERCICE : La racine en puissance
+NIVEAU : 2
+NOMBRES : r = 4 (2..12)
+ÉNONCÉ : Calculer {r*r}^(1/2)
+DÉPART : {r*r}^(1/2)
+RÉPONSE : {r}
+CORRIGÉ : √{r*r} = {r}
+
+EXERCICE : Réduire
+NIVEAU : 3
+NOMBRES : a = 4 (5..9) ; b = 3 (1..9) ; c = 2 (2..4) ; d = 5 (1..9)
+ÉNONCÉ : Réduire {a}x + {b} − {c}x + {d}
+DÉPART : {a}x + {b} − {c}x + {d}
+RÉPONSE : {a-c}x + {b+d}
+FORME : réduite
+
+EXERCICE : Développer avec un nombre devant
+NIVEAU : 3
+NOMBRES : k = 3 (2..7) ; a = 2 (2..6) ; b = 4 (1..9)
+ÉNONCÉ : Développer {k}({a}x − {b})
+DÉPART : {k}({a}x − {b})
+RÉPONSE : {k*a}x − {k*b}
+FORME : développée
+
+EXERCICE : Développer deux parenthèses
+NIVEAU : 3
+NOMBRES : a = 2 (1..7) ; b = 5 (1..7) ; a ≠ b
+ÉNONCÉ : Développer (x + {a})(x − {b})
+DÉPART : (x + {a})(x − {b})
+RÉPONSE : x² + {a-b}x − {a*b}
+FORME : développée
+CORRIGÉ : x² − {b}x + {a}x − {a*b} = x² + {a-b}x − {a*b}
+
+EXERCICE : Développer un carré
+NIVEAU : 3
+NOMBRES : a = 4 (1..10)
+ÉNONCÉ : Développer (x − {a})²
+DÉPART : (x − {a})²
+RÉPONSE : x² − {2*a}x + {a*a}
+FORME : développée
+
+EXERCICE : Sortir le facteur commun
+NIVEAU : 3
+NOMBRES : k = 5 (2..9) ; a = 2 (1..9)
+ÉNONCÉ : Factoriser {k}x² + {k*a}x
+DÉPART : {k}x² + {k*a}x
+RÉPONSE : {k}x(x + {a})
+FORME : factorisée
+
+EXERCICE : Factoriser une différence de carrés
+NIVEAU : 3
+NOMBRES : a = 3 (1..12)
+ÉNONCÉ : Factoriser x² − {a*a}
+DÉPART : x² − {a*a}
+RÉPONSE : (x − {a})(x + {a})
+FORME : factorisée
+CORRIGÉ : x² − {a}² = (x − {a})(x + {a})
+
+EXERCICE : Calculer une image
+NIVEAU : 4
+NOMBRES : a = 2 (1..4) ; b = 3 (1..6) ; c = 1 (1..9) ; t = 2 (−4..4)
+ÉNONCÉ : Soit f(x) = {a}x² − {b}x + {c}. Calculer f({t}).
+DÉPART : {a} × ({t})² − {b} × ({t}) + {c}
+RÉPONSE : {a*t^2-b*t+c}
+
+EXERCICE : Une fonction de deux variables
+NIVEAU : 4
+NOMBRES : a = 3 (1..6) ; b = 2 (1..6) ; s = 2 (−4..6) ; t = 5 (−4..6)
+ÉNONCÉ : Soit f(x, y) = {a}x − {b}y + xy. Calculer f({s} ; {t}).
+DÉPART : {a} × ({s}) − {b} × ({t}) + ({s}) × ({t})
+RÉPONSE : {a*s-b*t+s*t}
